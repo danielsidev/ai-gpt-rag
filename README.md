@@ -2,6 +2,10 @@
 
 A example of how we can connect with open ai with python and how we can create embeddings and make RAG on Pinecone.
 
+![OpenAI API](https://img.shields.io/badge/OpenAI-API-10a37f?style=for-the-badge&logo=openai&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-Vector_DB-000000?style=for-the-badge&logoColor=white) <img src="https://s3.amazonaws.com/appforest_uf/f1679157815668x357855949495047500/io6cC6vZ_400x400.png" alt="Claude AI" width="28" height="28"/>
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 ### First, we need export our open ai api key ans pinecone api key as an environment variable
 
 ```
